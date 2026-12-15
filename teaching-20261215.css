@@ -1,0 +1,43 @@
+.class-links {border-top:1px solid var(--accent);margin-top:16px;padding-top:12px}
+.class-assignment {padding:12px;border:1px solid #666;border-radius:10px;margin:12px 0}
+.class-assignment h4 {color:var(--accent);margin:0 0 10px}
+.class-assignment details {margin:10px 0;padding:10px;background:#161616;border-radius:8px}
+.class-assignment summary {cursor:pointer;line-height:1.5}
+.class-assignment label:has(input[type=checkbox]) {display:flex;align-items:center;gap:12px}
+.class-assignment input[type=checkbox] {width:24px;height:24px;accent-color:var(--accent)}
+.class-assignment textarea {width:100%;box-sizing:border-box;min-height:70px}
+#class-assignment-dialog {max-height:85vh;overflow:auto}
+
+/* Explicit 12-hour selectors across locales, without changing stored class times. */
+.time-picker-12 {border:0;padding:0;margin:14px 0;min-width:0}
+.time-picker-12 legend {padding:0 0 7px;font:inherit}
+.time-picker-row {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.time-picker-row select {min-height:48px;width:100%;min-width:0;padding:10px 6px}
+
+.schedule-controls {margin:14px 0}
+.schedule-controls>button {width:auto;margin-right:8px;min-height:44px}
+.schedule-calendar {border:1px solid var(--accent);padding:10px;border-radius:12px}
+.calendar-nav {display:flex;gap:6px;align-items:center;justify-content:space-between}
+.calendar-nav button {width:auto;padding:8px;font-size:.83rem;min-height:44px}
+.calendar-nav strong {text-align:center}
+.calendar-grid {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
+.calendar-grid span {font-size:.75rem;padding:5px 0}
+.calendar-grid button {margin:0;font-size:.8rem;min-height:44px;padding:2px;background:#2b2b2b;color:#fff;border:1px solid #555}
+.calendar-grid button[aria-pressed=true] {background:var(--accent);color:#111;border-color:var(--accent)}
+.calendar-grid button.calendar-today {border-color:var(--accent)}
+.schedule-recurrence {border:1px solid #666;border-radius:10px;padding:8px 12px}
+.schedule-recurrence label:has(input[type=checkbox]) {display:flex;align-items:center;gap:8px}
+.schedule-recurrence input[type=checkbox] {width:22px;height:22px;accent-color:var(--accent)}
+.schedule-weekdays {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.schedule-weekdays label {margin:4px 0;font-size:.9rem}
+
+.lesson-videos {border-top:1px solid #555;margin-top:12px;padding-top:10px}
+.lesson-videos h4 {color:var(--accent);margin:0 0 8px}
+.lesson-video {border:1px solid #666;border-radius:9px;padding:10px;margin:8px 0;background:#171717;overflow-wrap:anywhere}
+.lesson-video summary {cursor:pointer;color:var(--accent);font-weight:700;padding:7px 0}
+.lesson-video iframe {display:block;box-sizing:border-box;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#080808}
+.lesson-video p,.lesson-videos small {font-size:.86rem;line-height:1.4}
+.lesson-video a {display:inline-block;color:var(--accent);min-height:44px}
+.assigned-lesson-step {border-bottom:1px solid #555;padding:10px 0}
+
+#class-assignment-dialog {background:#222;color:white;max-width:min(90vw,560px);max-height:85vh;overflow:auto;border:1px solid var(--accent);border-radius:12px;} #class-assignment-dialog label{display:block;margin:8px 0;} #class-assignment-dialog select,#class-assignment-dialog input{display:block;width:100%;box-sizing:border-box;} .class-links button,.assigned-lesson-step button{margin:5px 0;} .class-assignment label{display:block;} .class-assignment input[type=checkbox]{width:auto;} .teacher-records article{padding:14px;border:1px solid #555;border-radius:12px;margin:10px 0;} .teacher-records form label{display:block;} .teacher-records input,.teacher-records textarea,.teacher-records select{box-sizing:border-box;max-width:100%;} .teacher-records [hidden],.lesson-video [hidden]{display:none!important;}
